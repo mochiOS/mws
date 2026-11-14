@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "steps": [
+    "cargo build --offline --release --manifest-path $(PROJECT)/Cargo.toml --target-dir $(PROJECT)/target"
+  ],
+  "package": {
+    "name": "mws",
+    "version": "0.1.0",
+    "target": "x86_64-mochios",
+    "abi": "mochios-1"
+  },
+  "artifact": "out/mdp/mws.tar.mdp",
+  "exports": [
+    {
+      "source": "target/release/mws",
+      "area": "development-host",
+      "destination": "mws",
+      "mode": 493
+    }
+  ]
+}
