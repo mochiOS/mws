@@ -1,7 +1,7 @@
 {
   "format": 1,
   "steps": [
-    "cargo build --offline --release --manifest-path $(PROJECT)/Cargo.toml --target-dir $(PROJECT)/target"
+    "cargo build --release --manifest-path $(PROJECT)/Cargo.toml --target-dir $(PROJECT)/target"
   ],
   "package": {
     "name": "mws",
